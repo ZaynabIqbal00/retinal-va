@@ -9,7 +9,7 @@ Predicting the Visual Acuity group (`grouped_VA`) of eyes with wet AMD from reti
 - [x] EDA
 - [x] Patient-wise train/test split (by eye ID)
 - [x] Preprocessing pipeline
-- [ ] Model training and comparison
-- [ ] Evaluation
-- [ ] GUI
-- [ ] Report
+- [x] Model training and comparison
+- [x] Evaluation
+- [x] GUI
+- [x] Report
